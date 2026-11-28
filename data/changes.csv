@@ -1,12 +1,9 @@
 Change,Ticker,Issuer Name,Exchange,Sector,Industry (SIC Description),Public Float ($M),Revenue ($M),First EDGAR Filing,Flags
-added,AVZO,"Avenzo Therapeutics, Inc.",NASDAQ,Biotech & Pharma,Pharmaceutical Preparations,,0.9,2018-05-07,accumulated deficit
-added,BIP,Brookfield Infrastructure Partners Inc. Class A Subordinate Voting Shares,NYSE,Utilities,Natural Gas Transmisison & Distribution,,,2026-11-19,
-added,CLYD,"Clywedog Therapeutics Holdings, Inc.",NASDAQ,Biotech & Pharma,Pharmaceutical Preparations,,,2025-11-07,accumulated deficit
-added,EVRL,Everli Global Holdings,NASDAQ,Services,"Services-Business Services, NEC",,,2024-04-05,negative book equity; accumulated deficit
-added,QSPC,"Quantum Space, Inc. Class A-1 Common Stock",NYSE,Manufacturing,Guided Missiles & Space Vehicles & Parts,,,2026-08-12,
-added,VESI,"Vesicor Therapeutics Holdings, Inc.",NASDAQ,Biotech & Pharma,"Biological Products, (No Diagnostic Substances)",,,2023-12-21,late-filing notice; negative book equity; accumulated deficit
-removed,BKHA,Black Hawk Acquisition Corporation,,,,,,,
-removed,EBMT,"Eagle Bancorp Montana, Inc.",,,,,,,
-removed,IPFX,Inflection Point Acquisition Corp. VI,,,,,,,
-removed,MACI,Melar Acquisition Corp. I,,,,,,,
-removed,RLYB,Rallybio Corporation,,,,,,,
+added,NCA,Nuveen California Municipal Income Fund Common Stock,NYSE,,,,,1995-04-28,4+ prospectuses in 12m
+removed,FNGR,"FingerMotion, Inc.",,,,,,,
+removed,BOW,Bowhead Specialty Holdings Inc. Common Stock,,,,,,,
+removed,DV,"DoubleVerify Holdings, Inc. Common Stock",,,,,,,
+removed,HCTI,"Healthcare Triangle, Inc.",,,,,,,
+removed,PASG,"Passage Bio, Inc.",,,,,,,
+removed,SAFX,"XCF Global, Inc.",,,,,,,
+removed,VVOS,"Vivos Therapeutics, Inc.",,,,,,,
