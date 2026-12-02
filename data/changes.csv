@@ -1,9 +1,11 @@
 Change,Ticker,Issuer Name,Exchange,Sector,Industry (SIC Description),Public Float ($M),Revenue ($M),First EDGAR Filing,Flags
-added,NCA,Nuveen California Municipal Income Fund Common Stock,NYSE,,,,,1995-04-28,4+ prospectuses in 12m
-removed,FNGR,"FingerMotion, Inc.",,,,,,,
-removed,BOW,Bowhead Specialty Holdings Inc. Common Stock,,,,,,,
-removed,DV,"DoubleVerify Holdings, Inc. Common Stock",,,,,,,
-removed,HCTI,"Healthcare Triangle, Inc.",,,,,,,
-removed,PASG,"Passage Bio, Inc.",,,,,,,
-removed,SAFX,"XCF Global, Inc.",,,,,,,
-removed,VVOS,"Vivos Therapeutics, Inc.",,,,,,,
+added,BFLR,"BlueFlare, Inc.",NASDAQ,Software & IT Services,Services-Prepackaged Software,72.8,35.8,2014-03-14,exchange compliance issue; accumulated deficit
+added,OBMT,"Opportunity Bancorp, Inc.",NASDAQ,Banks,State Commercial Banks,,,2009-12-17,
+added,POWB,PowerBank Corporation,NASDAQ,Construction,Construction - Special Trade Contractors,,,2024-03-11,exchange compliance issue
+added,RMTX,"Remix Therapeutics, Inc.",NASDAQ,Biotech & Pharma,"Biological Products, (No Diagnostic Substances)",,,2019-09-06,accumulated deficit
+removed,HZO,"MarineMax, Inc.  (FL) Common Stock",,,,,,,
+removed,AES,The AES Corporation Common Stock,,,,,,,
+removed,PBK,PowerBank Corporation,,,,,,,
+removed,PBT,Permian Basin Royalty Trust Common Stock,,,,,,,
+removed,SST,"System1, Inc. Class A Common Stock",,,,,,,
+removed,VAL,Valaris Limited Common Shares,,,,,,,
