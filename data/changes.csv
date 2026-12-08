@@ -1,24 +1,7 @@
-Change,Ticker,Issuer Name,Exchange,Sector,Industry (SIC Description),Public Float ($M),Revenue ($M),First EDGAR Filing,Flags
-added,SUPA,"Superplanet, Inc.",NASDAQ,Software & IT Services,Services-Computer Integrated Systems Design,4.1,11.3,2014-10-08,accumulated deficit; 4+ prospectuses in 12m
-added,AGXI,"Ace Green Holdings, Inc.",NASDAQ,Utilities,Hazardous Waste Management,,,2021-10-18,late-filing notice; negative book equity; accumulated deficit
-added,ELRY,"Elroy Air, Inc.",NASDAQ,Software & IT Services,Services-Computer Integrated Systems Design,,,2025-10-28,late-filing notice; negative book equity; accumulated deficit; 4+ prospectuses in 12m
-added,FDVS,Foodverse Holding Limited,NASDAQ,Restaurants,Retail-Eating  Places,,9.6,2025-06-26,late-filing notice; accumulated deficit
-added,NG,NovaGold Corp Voting Common Stock,NYSE,Mining & Energy Extraction,Gold and Silver Ores,,0.0,2002-05-03,accumulated deficit
-added,NLST,"Netlist, Inc.",NASDAQ,Semiconductors & Electronics,Semiconductors & Related Devices,,188.6,2006-08-18,accumulated deficit
-added,NTH,"Nth Cycle Holdings, Inc. Common Stock",NYSE,Manufacturing,Industrial Inorganic Chemicals,,,2026-02-05,negative book equity; accumulated deficit
-added,OPRA,Opera Limited,NASDAQ,Software & IT Services,Services-Prepackaged Software,,,2018-05-08,
-added,PBT,"PBT Land and Minerals, Inc. Class A Common Stock",NYSE,"Finance, Insurance & Real Estate",Oil Royalty Traders,,,2026-07-29,negative book equity; accumulated deficit
-added,RACV,Research Alliance Corporation V,NASDAQ,"Finance, Insurance & Real Estate",Blank Checks,,,2026-11-09,
-removed,TECH,Bio-Techne Corp,,,,,,,
-removed,CRMT,"America's Car-Mart, Inc.",,,,,,,
-removed,SLE,"Super League Enterprise, Inc.",,,,,,,
-removed,AHT,Ashford Hospitality Trust Inc Common Stock,,,,,,,
-removed,BNT,Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares,,,,,,,
-removed,CCHH,CCH Holdings Ltd,,,,,,,
-removed,DSGR,"Distribution Solutions Group, Inc.",,,,,,,
-removed,GPMT,Granite Point Mortgage Trust Inc. Common Stock,,,,,,,
-removed,IPXG,Inection Point Acquisition Corp. VII,,,,,,,
-removed,NAD,Nuveen Quality Municipal Income Fund Common Stock,,,,,,,
-removed,NPCT,Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest,,,,,,,
-removed,PSNL,"Personalis, Inc.",,,,,,,
-removed,SITC,SITE Centers Corp. Common Stock,,,,,,,
+Change,Ticker,Issuer Name
+removed,BFLR,"BlueFlare, Inc."
+removed,TGL,Treasure Global Inc.
+removed,AFJK,"Aimei Health Technology Co., Ltd"
+removed,FTHM,Fathom Holdings Inc.
+removed,JBDI,JBDI Holdings Limited
+removed,OMH,Ohmyhome Limited
