@@ -1,7 +1,17 @@
-Change,Ticker,Issuer Name
-removed,BFLR,"BlueFlare, Inc."
-removed,TGL,Treasure Global Inc.
-removed,AFJK,"Aimei Health Technology Co., Ltd"
-removed,FTHM,Fathom Holdings Inc.
-removed,JBDI,JBDI Holdings Limited
-removed,OMH,Ohmyhome Limited
+Change,Ticker,Issuer Name,Exchange,Sector,Industry (SIC Description),Public Float ($M),Revenue ($M),First EDGAR Filing,Flags
+added,TSGB,Treasure Global Inc.,NASDAQ,Services,"Services-Business Services, NEC",10.1,5.2,2022-01-26,late-filing notice; accumulated deficit; share count +20% in 1y
+added,BHAI,BHAV Acquisition Corp II,NASDAQ,"Finance, Insurance & Real Estate",Blank Checks,,,2026-07-17,likely SPAC/shell
+added,NACB,"National Capital Bancorp, Inc.",NASDAQ,Banks,State Commercial Banks,,,2022-09-22,
+added,OMSW,Ohmyswift Limited,NASDAQ,Real Estate,Real Estate Agents & Managers (For Others),,9.5,2022-09-06,accumulated deficit; share count +20% in 1y
+added,RITR,Reitar Logtech Holdings Limited,NASDAQ,Real Estate,Real Estate Operators (No Developers) & Lessors,,28.3,2022-12-27,late-filing notice; accumulated deficit
+added,TLWR,Talawar Tx Inc.,NASDAQ,Biotech & Pharma,"Biological Products, (No Diagnostic Substances)",,,2026-06-29,
+removed,ALIS,Calisa Acquisition Corp,,,,,,,
+removed,ASPC,A SPAC III Acquisition Corp.,,,,,,,
+removed,BURU,"Nuburu, Inc. Common Stock",,,,,,,
+removed,INV,"Innventure, Inc.",,,,,,,
+removed,JATT,JATT II Acquisition Corp,,,,,,,
+removed,LAB,Standard BioTools Inc.,,,,,,,
+removed,OMEX,"Odyssey Marine Exploration, Inc.",,,,,,,
+removed,REFR,Research Frontiers Incorporated,,,,,,,
+removed,RPID,"Rapid Micro Biosystems, Inc.",,,,,,,
+removed,TGHL,The GrowHub Limited,,,,,,,
