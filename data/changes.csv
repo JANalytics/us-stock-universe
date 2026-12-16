@@ -1,17 +1,17 @@
 Change,Ticker,Issuer Name,Exchange,Sector,Industry (SIC Description),Public Float ($M),Revenue ($M),First EDGAR Filing,Flags
-added,TSGB,Treasure Global Inc.,NASDAQ,Services,"Services-Business Services, NEC",10.1,5.2,2022-01-26,late-filing notice; accumulated deficit; share count +20% in 1y
-added,BHAI,BHAV Acquisition Corp II,NASDAQ,"Finance, Insurance & Real Estate",Blank Checks,,,2026-07-17,likely SPAC/shell
-added,NACB,"National Capital Bancorp, Inc.",NASDAQ,Banks,State Commercial Banks,,,2022-09-22,
-added,OMSW,Ohmyswift Limited,NASDAQ,Real Estate,Real Estate Agents & Managers (For Others),,9.5,2022-09-06,accumulated deficit; share count +20% in 1y
-added,RITR,Reitar Logtech Holdings Limited,NASDAQ,Real Estate,Real Estate Operators (No Developers) & Lessors,,28.3,2022-12-27,late-filing notice; accumulated deficit
-added,TLWR,Talawar Tx Inc.,NASDAQ,Biotech & Pharma,"Biological Products, (No Diagnostic Substances)",,,2026-06-29,
-removed,ALIS,Calisa Acquisition Corp,,,,,,,
-removed,ASPC,A SPAC III Acquisition Corp.,,,,,,,
-removed,BURU,"Nuburu, Inc. Common Stock",,,,,,,
-removed,INV,"Innventure, Inc.",,,,,,,
-removed,JATT,JATT II Acquisition Corp,,,,,,,
-removed,LAB,Standard BioTools Inc.,,,,,,,
-removed,OMEX,"Odyssey Marine Exploration, Inc.",,,,,,,
-removed,REFR,Research Frontiers Incorporated,,,,,,,
-removed,RPID,"Rapid Micro Biosystems, Inc.",,,,,,,
-removed,TGHL,The GrowHub Limited,,,,,,,
+added,AASE,Agassi Sports Entertainment Corp.,NASDAQ,Retail Trade,Retail-Miscellaneous Retail,,,1996-05-15,accumulated deficit; share count +20% in 1y
+added,AOMC,American Ocean Minerals Corporation,NASDAQ,"Transport, Utilities & Communications",Water Transportation,,0.4,1995-10-16,late-filing notice; exchange compliance issue; negative book equity; accumulated deficit; share count +20% in 1y
+added,AVRX,"Avere Therapeutics, Inc.",NASDAQ,Biotech & Pharma,Pharmaceutical Preparations,,,2016-01-11,exchange compliance issue; accumulated deficit; share count +20% in 1y
+added,FBLL,Football Manager SPAC Inc.,NASDAQ,"Finance, Insurance & Real Estate",Blank Checks,,,2026-06-29,
+added,FMND,Formind Group Inc.,NASDAQ,Software & IT Services,Services-Prepackaged Software,,7.5,2021-08-31,exchange compliance issue; accumulated deficit
+added,GVAI,Goodvision AI Holding Limited,NASDAQ,Software & IT Services,Services-Computer Processing & Data Preparation,,,2024-06-28,
+added,TRLN,"Treeline Biosciences, Inc.",NASDAQ,Biotech & Pharma,Pharmaceutical Preparations,,85.3,2002-01-18,late-filing notice; accumulated deficit
+added,ZYMX,JBDI Holdings Limited,NASDAQ,Manufacturing,"Metal Shipping Barrels, Drums, Kegs & Pails",,8.5,2023-02-02,late-filing notice; accumulated deficit
+removed,DRMA,"Dermata Therapeutics, Inc.",,,,,,,
+removed,FULC,"Fulcrum Therapeutics, Inc.",,,,,,,
+removed,JACS,Jackson Acquisition Company II Class A Ordinary Shares,,,,,,,
+removed,KRAQ,KRAKacquisition Corp,,,,,,,
+removed,NXTC,"NextCure, Inc.",,,,,,,
+removed,OGN,Organon & Co. Common Stock,,,,,,,
+removed,RYET,Ruanyun Edai Technology Inc.,,,,,,,
+removed,STEM,"Stem, Inc. Class A Common Stock",,,,,,,
