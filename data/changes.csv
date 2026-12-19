@@ -1,17 +1,8 @@
 Change,Ticker,Issuer Name,Exchange,Sector,Industry (SIC Description),Public Float ($M),Revenue ($M),First EDGAR Filing,Flags
-added,AASE,Agassi Sports Entertainment Corp.,NASDAQ,Retail Trade,Retail-Miscellaneous Retail,,,1996-05-15,accumulated deficit; share count +20% in 1y
-added,AOMC,American Ocean Minerals Corporation,NASDAQ,"Transport, Utilities & Communications",Water Transportation,,0.4,1995-10-16,late-filing notice; exchange compliance issue; negative book equity; accumulated deficit; share count +20% in 1y
-added,AVRX,"Avere Therapeutics, Inc.",NASDAQ,Biotech & Pharma,Pharmaceutical Preparations,,,2016-01-11,exchange compliance issue; accumulated deficit; share count +20% in 1y
-added,FBLL,Football Manager SPAC Inc.,NASDAQ,"Finance, Insurance & Real Estate",Blank Checks,,,2026-06-29,
-added,FMND,Formind Group Inc.,NASDAQ,Software & IT Services,Services-Prepackaged Software,,7.5,2021-08-31,exchange compliance issue; accumulated deficit
-added,GVAI,Goodvision AI Holding Limited,NASDAQ,Software & IT Services,Services-Computer Processing & Data Preparation,,,2024-06-28,
-added,TRLN,"Treeline Biosciences, Inc.",NASDAQ,Biotech & Pharma,Pharmaceutical Preparations,,85.3,2002-01-18,late-filing notice; accumulated deficit
-added,ZYMX,JBDI Holdings Limited,NASDAQ,Manufacturing,"Metal Shipping Barrels, Drums, Kegs & Pails",,8.5,2023-02-02,late-filing notice; accumulated deficit
-removed,DRMA,"Dermata Therapeutics, Inc.",,,,,,,
-removed,FULC,"Fulcrum Therapeutics, Inc.",,,,,,,
-removed,JACS,Jackson Acquisition Company II Class A Ordinary Shares,,,,,,,
-removed,KRAQ,KRAKacquisition Corp,,,,,,,
-removed,NXTC,"NextCure, Inc.",,,,,,,
-removed,OGN,Organon & Co. Common Stock,,,,,,,
-removed,RYET,Ruanyun Edai Technology Inc.,,,,,,,
-removed,STEM,"Stem, Inc. Class A Common Stock",,,,,,,
+added,FFM,Fairmount Biotech Opportunities Corp.,NASDAQ,"Finance, Insurance & Real Estate",Blank Checks,,,2026-11-16,
+added,LIS,LIS Technologies Inc.,NASDAQ,Manufacturing,Industrial Inorganic Chemicals,,,2023-08-23,
+added,NTAQ,KRAKacquisition Corp,NASDAQ,"Finance, Insurance & Real Estate",Blank Checks,,,2025-09-16,negative book equity; accumulated deficit
+added,SLTE,"Slate Medicines, Inc.",NASDAQ,Biotech & Pharma,Pharmaceutical Preparations,,0.0,2016-07-25,accumulated deficit
+removed,AYTU,"Aytu BioPharma, Inc.",,,,,,,
+removed,BRSL,"Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares",,,,,,,
+removed,IRDM,Iridium Communications Inc,,,,,,,
