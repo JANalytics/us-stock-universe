@@ -1,6 +1,11 @@
-Change,Ticker,Issuer Name
-removed,MKTX,"MarketAxess Holdings, Inc."
-removed,BOLD,"Boundless Bio, Inc."
-removed,CHMI,Cherry Hill Mortgage Investment Corporation Common Stock
-removed,CRIS,"Curis, Inc."
-removed,XPON,"Expion Energy, Inc."
+Change,Ticker,Issuer Name,Exchange,Sector,Industry (SIC Description),Public Float ($M),Revenue ($M),First EDGAR Filing,Flags
+added,AATD,"Serapha Bio, Inc.",NASDAQ,Biotech & Pharma,Pharmaceutical Preparations,,,2020-03-12,accumulated deficit; share count +20% in 1y
+added,BEP,Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares,NYSE,Utilities,Electric Services,,,2011-10-25,
+added,ENGY,"Expion Energy, Inc.",NASDAQ,Manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies",,9.7,2021-11-29,late-filing notice; accumulated deficit; share count +20% in 1y
+removed,BCCQ,Bleichroeder Acquisition Corp. III,,,,,,,
+removed,BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,,,,,,,
+removed,BRAG,Bragg Gaming Group Inc.,,,,,,,
+removed,CABO,"Cable One, Inc. Common Stock",,,,,,,
+removed,CSTE,Caesarstone Ltd.,,,,,,,
+removed,LVWR,"LiveWire Group, Inc. Common Stock",,,,,,,
+removed,RACC,Research Alliance Corporation III,,,,,,,
