@@ -1,11 +1,13 @@
 Change,Ticker,Issuer Name,Exchange,Sector,Industry (SIC Description),Public Float ($M),Revenue ($M),First EDGAR Filing,Flags
-added,AATD,"Serapha Bio, Inc.",NASDAQ,Biotech & Pharma,Pharmaceutical Preparations,,,2020-03-12,accumulated deficit; share count +20% in 1y
-added,BEP,Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares,NYSE,Utilities,Electric Services,,,2011-10-25,
-added,ENGY,"Expion Energy, Inc.",NASDAQ,Manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies",,9.7,2021-11-29,late-filing notice; accumulated deficit; share count +20% in 1y
-removed,BCCQ,Bleichroeder Acquisition Corp. III,,,,,,,
-removed,BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,,,,,,,
-removed,BRAG,Bragg Gaming Group Inc.,,,,,,,
-removed,CABO,"Cable One, Inc. Common Stock",,,,,,,
-removed,CSTE,Caesarstone Ltd.,,,,,,,
-removed,LVWR,"LiveWire Group, Inc. Common Stock",,,,,,,
-removed,RACC,Research Alliance Corporation III,,,,,,,
+added,GLTK,GlobalTech Corporation,NASDAQ,"Transport, Utilities & Communications",Telephone Communications (No Radiotelephone),,0.6,2022-09-29,negative book equity; accumulated deficit
+added,IPXX,Inflection Point Mach X Bleichroeder Corp,NASDAQ,Mining & Energy Extraction,Metal Mining,,1.6,2023-04-05,accumulated deficit; share count +20% in 1y; 4+ prospectuses in 12m
+added,MTXL,"Eos SENOLYTIX, Inc.",NASDAQ,Biotech & Pharma,Pharmaceutical Preparations,,7.8,2013-05-24,accumulated deficit; 4+ prospectuses in 12m
+added,OAKH,Oak Hill Bio Inc.,NASDAQ,Biotech & Pharma,Pharmaceutical Preparations,,,2026-03-24,negative book equity; accumulated deficit
+removed,FBLG,"FibroBiologics, Inc.",,,,,,,
+removed,HOWL,"Werewolf Therapeutics, Inc.",,,,,,,
+removed,HTCO,High-Trend International Group,,,,,,,
+removed,PULM,"Pulmatrix, Inc.",,,,,,,
+removed,SMTI,Sanara MedTech Inc.,,,,,,,
+removed,SVAQ,Silicon Valley Acquisition Corp.,,,,,,,
+removed,UPLD,"Upland Software, Inc.",,,,,,,
+removed,VRNS,"Varonis Systems, Inc.",,,,,,,
