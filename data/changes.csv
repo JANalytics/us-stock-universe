@@ -1,13 +1,7 @@
 Change,Ticker,Issuer Name,Exchange,Sector,Industry (SIC Description),Public Float ($M),Revenue ($M),First EDGAR Filing,Flags
-added,GLTK,GlobalTech Corporation,NASDAQ,"Transport, Utilities & Communications",Telephone Communications (No Radiotelephone),,0.6,2022-09-29,negative book equity; accumulated deficit
-added,IPXX,Inflection Point Mach X Bleichroeder Corp,NASDAQ,Mining & Energy Extraction,Metal Mining,,1.6,2023-04-05,accumulated deficit; share count +20% in 1y; 4+ prospectuses in 12m
-added,MTXL,"Eos SENOLYTIX, Inc.",NASDAQ,Biotech & Pharma,Pharmaceutical Preparations,,7.8,2013-05-24,accumulated deficit; 4+ prospectuses in 12m
-added,OAKH,Oak Hill Bio Inc.,NASDAQ,Biotech & Pharma,Pharmaceutical Preparations,,,2026-03-24,negative book equity; accumulated deficit
-removed,FBLG,"FibroBiologics, Inc.",,,,,,,
-removed,HOWL,"Werewolf Therapeutics, Inc.",,,,,,,
-removed,HTCO,High-Trend International Group,,,,,,,
-removed,PULM,"Pulmatrix, Inc.",,,,,,,
-removed,SMTI,Sanara MedTech Inc.,,,,,,,
-removed,SVAQ,Silicon Valley Acquisition Corp.,,,,,,,
-removed,UPLD,"Upland Software, Inc.",,,,,,,
-removed,VRNS,"Varonis Systems, Inc.",,,,,,,
+added,AMBX,"Ambros Therapeutics, Inc.",NASDAQ,Biotech & Pharma,Pharmaceutical Preparations,,,2019-08-15,exchange compliance issue; accumulated deficit
+added,AXMVV,"Axiom Solutions International, Inc.",NASDAQ,Semiconductors & Electronics,Printed Circuit Boards,,,2026-04-23,
+added,EIGQ,"EigenQ Holdings, Inc.",NASDAQ,Software & IT Services,Services-Prepackaged Software,,,2025-09-18,negative book equity; accumulated deficit
+added,FLEXV,Flex Ltd.,NASDAQ,Semiconductors & Electronics,Printed Circuit Boards,,27914.0,1996-05-16,
+added,HTI,High-Trend International Group,NASDAQ,"Transport, Utilities & Communications",Deep Sea Foreign Transportation of  Freight,,214.4,2022-05-13,share count +20% in 1y
+removed,LOCL,Local Bounti Corporation Common Stock,,,,,,,
